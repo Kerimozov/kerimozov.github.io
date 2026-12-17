@@ -1,0 +1,5 @@
+#EXTM3U
+#EXTINF:-1 group-title="Test",MP4 Big Buck Bunny
+https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4
+#EXTINF:-1 group-title="Test",MP4 Elephants Dream
+https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ElephantsDream.mp4
