@@ -1,4 +1,7 @@
+#EXTM3U
 #EXTINF:-1 group-title="Test",HTTP Big Buck Bunny
 http://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4
 #EXTINF:-1 group-title="Test",W3 Schools mp4
 https://www.w3schools.com/html/mov_bbb.mp4
+#EXTINF:-1 group-title="Test",HTTPS Big Buck Bunny
+https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4
